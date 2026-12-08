@@ -1,0 +1,23 @@
+cuda-batch-vision - installation
+================================
+
+Requirements
+  * NVIDIA GPU (compute capability 7.0 or newer by default)
+  * CUDA Toolkit 11.x or 12.x with nvcc (C++17 support)
+  * make, g++
+  * Optional, for PNG montages: python3 + Pillow  (pip install pillow)
+
+No NPP, FreeImage or other third-party libraries are needed.
+
+Linux / Coursera lab
+  $ git clone <your-repo-url> && cd cuda-batch-vision
+  $ make                 # builds bin/gpu_batch
+  $ ./run.sh             # builds, runs all three pipelines, writes output/
+
+Choosing the GPU architecture
+  $ make SM="75"         # e.g. only Turing
+  $ make SM="70 80 86"   # several at once
+  If nvcc is not at /usr/local/cuda:  make CUDA_PATH=/path/to/cuda
+
+Windows
+  Use WSL2 with the CUDA toolkit, then follow the Linux steps.

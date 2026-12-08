@@ -1,0 +1,18 @@
+Device: Tesla T4 (SM 7.5)
+Images: 390  ops: blur-sobel  streams: 4
+Processed 390 images (12.5798 Mpixels)
+Wall time:          0.977611 s  (398.932 images/s, includes file I/O)
+Mean GPU time/img:  0.0366625 ms (copy + kernels + copy back)
+Verify vs CPU ref:  max |diff| = 255 gray levels -> FAIL
+Device: Tesla T4 (SM 7.5)
+Images: 390  ops: equalize-sharpen  streams: 4
+Processed 390 images (12.5798 Mpixels)
+Wall time:          0.937806 s  (415.864 images/s, includes file I/O)
+Mean GPU time/img:  0.0535337 ms (copy + kernels + copy back)
+Verify vs CPU ref:  max |diff| = 2 gray levels -> FAIL
+Device: Tesla T4 (SM 7.5)
+Images: 390  ops: blur  streams: 4
+Processed 390 images (12.5798 Mpixels)
+Wall time:          0.848786 s  (459.48 images/s, includes file I/O)
+Mean GPU time/img:  0.0331237 ms (copy + kernels + copy back)
+Verify vs CPU ref:  max |diff| = 1 gray levels -> PASS
